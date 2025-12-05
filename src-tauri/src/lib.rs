@@ -1,4 +1,5 @@
 pub mod db;
+pub mod ingestion;
 pub mod models;
 
 // Learn more about Tauri commands at https://tauri.app/develop/calling-rust/
