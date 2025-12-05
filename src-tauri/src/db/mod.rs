@@ -1,10 +1,12 @@
 //! Database module for local SQLite storage.
 
+pub mod observations;
 pub mod schema;
 
 use rusqlite::Connection;
 use std::path::Path;
 
+pub use observations::*;
 pub use schema::init_schema;
 
 /// Open or create the local database.
